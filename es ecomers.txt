@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Negozio Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Negozio Online</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="checkout.html">Carrello</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>I Nostri Prodotti</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/150" alt="Prodotto 1">
+                <h3>Prodotto 1</h3>
+                <p>Descrizione breve del prodotto.</p>
+                <p>€19,99</p>
+                <button onclick="aggiungiAlCarrello('Prodotto 1', 19.99)">Aggiungi al carrello</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/150" alt="Prodotto 2">
+                <h3>Prodotto 2</h3>
+                <p>Descrizione breve del prodotto.</p>
+                <p>€29,99</p>
+                <button onclick="aggiungiAlCarrello('Prodotto 2', 29.99)">Aggiungi al carrello</button>
+            </div>
+            <!-- Aggiungi altri prodotti qui -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Negozio Online</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
